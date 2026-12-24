@@ -21,8 +21,16 @@ Drop a script into Soldum and get the breakdown, the schedule and the budget. Mo
 
 **You decide.** Money, contracts and messages always wait for a human yes. Data is hosted in Paris.
 
+## Where it works
+
+**Produce.** France. Belgium, the United States and Cameroon open on request.
+
+**Co-produce with France.** Belgium, Cameroon, Georgia, Germany, Greece, Italy, Luxembourg, Morocco and the United Kingdom. Latvia, with a third country on board.
+
+**Claim.** Tax incentives and cash rebates, estimated from your budget: Belgium, Croatia, Georgia, Germany (shoots from 2027), Greece, Italy, Jordan, Latvia, Morocco, the United Kingdom and ten US states.
+
 ## 650 releases since August
 
-First line of code in June 2026, version 1.0 in August, Belgium and co-productions in November. Next: the United States, then more of Europe.
+First line of code in June 2026, version 1.0 in August, Belgium and co-productions in November.
 
 Our code is private, the product isn't. [Try it free for 14 days](https://soldum.fr/en), no card needed.
